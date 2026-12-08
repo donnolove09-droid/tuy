@@ -1,0 +1,26 @@
+ASN CHECKER BOT — DANH SACH FILE DAY DU (ke ca file an tren iOS)
+=================================================================
+File bat dau bang dau cham (.) iOS Files / Finder KHONG hien thi.
+Day la danh sach day du — khong thieu file nao.
+
+bot.py                 bot Telegram (long polling) + web /health            [BAT BUOC]
+lqcore.py              engine dang nhap + lay profile/skin/rank             [BAT BUOC]
+render_card.py         ve anh card PNG (Pillow)                             [BAT BUOC]
+requirements.txt       requests, pillow                                     [BAT BUOC]
+assets/fonts/DejaVuSans.ttf       font chu thuong (tieng Viet co dau)
+assets/fonts/DejaVuSans-Bold.ttf  font chu dam
+cache/*.jpg            cache anh tuong + nhan skin (49 file, tai san)
+render.yaml            blueprint deploy Render
+Dockerfile             deploy bang Docker tren VPS
+Procfile               cho cac nen tang doc Procfile
+run.sh                 chay local (./run.sh)
+README_ASN.md          huong dan day du
+FILES.txt              file nay
+
+--- FILE AN (bat dau bang dau cham) ---
+.env.example           mau bien moi truong (noi dung cung co trong README muc 4)
+.gitignore             bo qua cache/data khi commit git
+
+--- KHONG co trong zip nay ---
+data/                  anh card tam (tu sinh khi chay)
+__pycache__/           cache python (tu sinh)

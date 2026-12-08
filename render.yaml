@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: asn-lq-checker
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: WORKERS
+        value: "4"
+      - key: DATA_DIR
+        value: /tmp/asn-data
